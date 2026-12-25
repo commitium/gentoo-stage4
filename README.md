@@ -1,6 +1,7 @@
 # Gentoo stage4 — Dell Latitude 5430 (runit)
 
 Private release of a Gentoo stage4 tarball built on 2026-12-06 for a Dell Latitude 5430.
+Warning: You very likely don't need this, and the instructions are tailored for me, NOT for general purpose.
 
 ## What's in it
 
